@@ -2,6 +2,8 @@
 
 ## Patrón de Repositorio
 
+### Creo un controlador Auth para que medie para los accesos a la base de datos
+
 Se crea un recurso "auth" y en el services se hacen los llamados a la base de datos de usuarios a través de la inyeccion del repository de Users
 
 **-atuh.module**
@@ -24,3 +26,7 @@ Se crea un recurso "auth" y en el services se hacen los llamados a la base de da
   `) {}`
 
 a través de eso, utilizo los métodos del servicio de usuario
+
+### Utilizo la entidad Users para hacer las consultas a la bd.
+
+Es el servicio de usuario, a través de la entidad User
