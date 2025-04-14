@@ -1,8 +1,6 @@
 # Authenticacion
 
-## Dos formas para organizar el código utilizando patrones de diseños distintos
-
-### Patrón de Repositorio
+## Patrón de Repositorio
 
 Se crea un recurso "auth" y en el services se hacen los llamados a la base de datos de usuarios a través de la inyeccion del repository de Users
 
