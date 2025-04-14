@@ -7,6 +7,7 @@
 Se crea un recurso "auth" y en el services se hacen los llamados a la base de datos de usuarios a través de la inyeccion del repository de Users
 
 **-atuh.module**
+
 `@Module({`
   `imports: [UsersModule],`
   `providers: [AuthService, UsersService],`
@@ -15,6 +16,7 @@ Se crea un recurso "auth" y en el services se hacen los llamados a la base de da
 `export class AuthModule {}`
 
 **-atuh.services**
+
 `import { User } from './user.entity';`
 
 `export class AuthService {`
