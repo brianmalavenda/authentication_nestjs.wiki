@@ -27,6 +27,5 @@ Se crea un recurso "auth" y en el services se hacen los llamados a la base de da
 
 a través de eso, utilizo los métodos del servicio de usuario
 
-### Utilizo la entidad Users para hacer las consultas a la bd.
+el módulo auth tiene la lógica de authenticar pero solo va a la base de datos a través del servicio de usuarios y luego de la entidad users
 
-Es el servicio de usuario, a través de la entidad User
